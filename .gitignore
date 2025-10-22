@@ -1,0 +1,8 @@
+Model/.venv
+Model/IMDB Dataset.csv
+Model/sentiment_model.pkl
+Model/vectorizer.pkl
+.venv
+Model/__pycache__
+Server/__pycache__
+.git
